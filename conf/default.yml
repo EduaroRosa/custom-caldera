@@ -35,6 +35,7 @@ plugins:
 - access
 - atomic
 - compass
+- custom_campaign
 - debrief
 - fieldmanual
 - manx
